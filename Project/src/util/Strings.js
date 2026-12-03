@@ -21,4 +21,17 @@ const Strings = {
   actionSaveSuccess: 'Guardado.',
   tripsDeleted: 'Viagem apagada.',
   placesDeleted: 'Local apagado.',
+
+  loginWelcome: 'Bem-vindo ao TripTrail',
+  loginHintEmail: 'Email',
+  loginHintPassword: 'Palavra-passe',
+  loginActionEnter: 'Entrar',
+  loginActionRegister: 'Criar conta',
+  registerTitle: 'Criar conta',
+  registerHintName: 'Nome',
+  registerHintEmail: 'Email',
+  registerHintPassword: 'Palavra-passe (mínimo 6 caracteres)',
+  registerHintPasswordConfirm: 'Repetir palavra-passe',
+  registerActionSave: 'Criar conta',
+  registerPasswordMismatch: 'As palavras-passe não coincidem.',
 };
