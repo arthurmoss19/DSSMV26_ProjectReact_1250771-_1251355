@@ -15,9 +15,6 @@ import Routes from './Routes';
 import Strings from '../util/Strings';
 import {Colors, FontSize, Spacing} from '../util/Theme';
 
-/**
- * Ecrã de arranque enquanto a sessão é restaurada.
- */
 function BootScreen() {
   return (
     <View style={styles.boot}>
@@ -28,11 +25,6 @@ function BootScreen() {
   );
 }
 
-/**
- * Apresenta o ecrã correspondente à rota guardada no Store.
- * Este é o único consumidor do contexto: injeta {state, dispatch} em cada
- * ecrã, mantendo o fluxo de dados unidirecional (View -> Action -> Reducer -> Store -> View).
- */
 class RouterContent extends Component {
   componentDidMount() {
     this.backHandler = BackHandler.addEventListener(
