@@ -35,3 +35,5 @@ const Strings = {
   registerActionSave: 'Criar conta',
   registerPasswordMismatch: 'As palavras-passe não coincidem.',
 };
+
+export default Strings;
