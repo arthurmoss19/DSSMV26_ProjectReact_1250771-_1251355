@@ -67,10 +67,6 @@ export default class LoginScreen extends Component {
           <ScrollView
             contentContainerStyle={styles.scroll}
             keyboardShouldPersistTaps="handled">
-            <View style={styles.logoBox}>
-              <Text style={styles.logo}>🧭</Text>
-            </View>
-
             <Text style={styles.appName}>{Strings.appName}</Text>
             <Text style={styles.welcome}>{Strings.loginWelcome}</Text>
 
@@ -78,7 +74,6 @@ export default class LoginScreen extends Component {
               label={Strings.loginHintEmail}
               value={email}
               onChangeText={value => this.setState({email: value})}
-              placeholder="nome@exemplo.pt"
               keyboardType="email-address"
               autoCapitalize="none"
               autoCorrect={false}
@@ -89,7 +84,6 @@ export default class LoginScreen extends Component {
               label={Strings.loginHintPassword}
               value={password}
               onChangeText={value => this.setState({password: value})}
-              placeholder="••••••"
               secureTextEntry
               editable={!loading}
               onSubmitEditing={this.doLogin}
@@ -125,22 +119,8 @@ const styles = StyleSheet.create({
   },
   scroll: {
     padding: Spacing.lg,
-    paddingTop: Spacing.xl,
-  },
-  logoBox: {
-    width: 96,
-    height: 96,
-    borderRadius: 48,
-    backgroundColor: Colors.primarySoft,
-    alignSelf: 'center',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  logo: {
-    fontSize: 48,
   },
   appName: {
-    marginTop: Spacing.md,
     textAlign: 'center',
     color: Colors.primary,
     fontSize: FontSize.heading,
